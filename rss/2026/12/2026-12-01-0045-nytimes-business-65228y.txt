@@ -1,0 +1,52 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-11-30T10:45:12.512Z - 2026-11-30T16:45:12.512Z
+【数量】5
+
+【本邮件新闻标题汇总】
+1. 面对国会审查，Nvidia 推出新合规措施
+2. 工会将医疗保健列为国会民主党首要诉求
+3. 华尔街在 AI 交易瓦解后面临连续第三个月亏损
+4. “汽车现在更便宜了”：中国品牌如何搅动阿根廷市场
+5. 黄仁勋备受质疑
+
+==============================
+
+1. 面对国会审查，Nvidia 推出新合规措施
+【摘要】这家芯片制造商将聘请一名首席合规官，并开始要求海外芯片买家追踪其技术所在地。
+【原标题】Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny
+【发布时间】2026-11-30T16:08:48.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html
+
+------------------------------
+
+2. 工会将医疗保健列为国会民主党首要诉求
+【摘要】工会领袖希望帮助他们当选的立法者专注于侵蚀工资的医疗保健削减和成本。
+【原标题】Unions Put Health Care Atop Wish List for Democrats in Congress
+【发布时间】2026-11-30T14:59:36.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html
+
+------------------------------
+
+3. 华尔街在 AI 交易瓦解后面临连续第三个月亏损
+【摘要】尽管上周出现反弹，标普500指数仍有望创下自3月以来的最差月度表现。
+【原标题】Wall St. Faces Third Losing Month After A.I. Trade Unravels
+【发布时间】2026-11-30T14:35:59.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
+
+------------------------------
+
+4. “汽车现在更便宜了”：中国品牌如何搅动阿根廷市场
+【摘要】得益于较低关税，中国制造商正在阿根廷销售大量混合动力和电动汽车，此前当地消费者为配置不多的汽车支付了高价。
+【原标题】‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina
+【发布时间】2026-11-30T13:57:34.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html
+
+------------------------------
+
+5. 黄仁勋备受质疑
+【摘要】Nvidia 新近复职的首席执行官本周将在国会山作证。立法者想知道先进的 Nvidia 芯片是如何流入中国的。
+【原标题】Jensen Huang in the Hot Seat
+【发布时间】2026-11-30T12:51:24.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html
