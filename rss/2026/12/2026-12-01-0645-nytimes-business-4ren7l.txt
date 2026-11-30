@@ -1,0 +1,88 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-11-30T16:45:13.072Z - 2026-11-30T22:45:13.072Z
+【数量】9
+
+【本邮件新闻标题汇总】
+1. 白宫盟友可能即将接管监管机构
+2. College Board 表示黑客利用人工智能工具访问学生账户
+3. 自称是 GTA VI 的杰森·杜瓦尔 的男子在华盛顿特区被控犯有连环犯罪
+4. 尽管人工智能交易走向崩溃，华尔街连续第三个月下跌
+5. ‘我不做末日预言者’：Mark Cuban 谈医疗保健、人工智能和德克萨斯政治
+6. 被解雇的华纳兄弟电影高管加入 Netflix
+7. ‘现在汽车更便宜了’：中国品牌如何给阿根廷带来冲击
+8. Jensen Huang 身处风口
+9. 工会将医疗保健列入民主党国会内的愿望清单
+
+==============================
+
+1. 白宫盟友可能即将接管监管机构
+【摘要】如果经确认，埃里克·尤尔德将获得领导一个监督机构的15年任期，该机构最近发现了白宫存在违规模式。
+【原标题】A White House Ally Could Soon Assume Watchdog Role
+【发布时间】2026-11-30T22:42:53.000Z
+【链接】https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html
+
+------------------------------
+
+2. College Board 表示黑客利用人工智能工具访问学生账户
+【摘要】管理 SAT 和高级课程考试的非营利组织表示，这起数据泄露涉及一个学生使用其注册考试和申请经济援助的系统。
+【原标题】College Board Says Hackers Used A.I. Tool to Access Student Accounts
+【发布时间】2026-11-30T22:12:39.000Z
+【链接】https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html
+
+------------------------------
+
+3. 自称是 GTA VI 的杰森·杜瓦尔 的男子在华盛顿特区被控犯有连环犯罪
+【摘要】21 岁 来自 弗吉尼亚州 的 男子 于 感恩节 早上 在 华盛顿特区 被捕， 当局 指控 他 涉及 劫车 和 入室盗窃。
+【原标题】Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree
+【发布时间】2026-11-30T21:09:10.000Z
+【链接】https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html
+
+------------------------------
+
+4. 尽管人工智能交易走向崩溃，华尔街连续第三个月下跌
+【摘要】尽管 上周 有 反弹， 标普 500 指数 出现 自 三月 以来 最差 的 一个月 表现。
+【原标题】Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels
+【发布时间】2026-11-30T21:05:29.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
+
+------------------------------
+
+5. ‘我不做末日预言者’：Mark Cuban 谈医疗保健、人工智能和德克萨斯政治
+【摘要】总部 位于 达拉斯 的 亿万富翁 Mark Cuban 的 最新 企业 旨在 降低 医药 成本， 他 愿意 与 共和党人、民主党人和 人工智能 合作 来 完成。
+【原标题】‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics
+【发布时间】2026-11-30T19:35:04.000Z
+【链接】https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html
+
+------------------------------
+
+6. 被解雇的华纳兄弟电影高管加入 Netflix
+【摘要】Pamela Abdy 和 Michael De Luca 将经营自己的电影公司，该公司每年制作五部电影。
+【原标题】Fired Warner Bros. Film Chiefs Land at Netflix
+【发布时间】2026-11-30T19:13:19.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html
+
+------------------------------
+
+7. ‘现在汽车更便宜了’：中国品牌如何给阿根廷带来冲击
+【摘要】由于 关税 降低， 中国 制造商 在 阿根廷 大量 销售 混合动力 和 电动车， 此前 消费者 在 购买 没有 多少 附加 设施 的 汽车 时 支付 了 很高 的 价格。
+【原标题】‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina
+【发布时间】2026-11-30T19:12:52.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html
+
+------------------------------
+
+8. Jensen Huang 身处风口
+【摘要】Nvidia 公司 新 恢复 的 首席执行官 将 于 本周 在 国会山 作证。 议员 们 想 知道 先进 的 Nvidia 芯片 如何 进入 中国。
+【原标题】Jensen Huang in the Hot Seat
+【发布时间】2026-11-30T17:41:48.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html
+
+------------------------------
+
+9. 工会将医疗保健列入民主党国会内的愿望清单
+【摘要】劳工 领导人 希望 他们 帮助 当选 的 国会议员 把 注意力 集中 在 削减 医疗保健 和 正在 侵蚀 工资 的 费用 上。
+【原标题】Unions Put Health Care Atop Wish List for Democrats in Congress
+【发布时间】2026-11-30T16:49:17.000Z
+【链接】https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html
