@@ -1,0 +1,88 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-02T04:45:10.092Z - 2026-12-02T10:45:10.092Z
+【数量】9
+
+【本邮件新闻标题汇总】
+1. 数十年来，沃伦·巴菲特举办“资本主义者的伍德斯托克”
+2. Nvidia 首席法务官将闭门出席国会作证
+3. 特朗普威胁加征更多关税，加拿大试图挽救一座汽车工厂
+4. 硅谷的人工智能巨头已成为间谍的头号目标
+5. 美国正努力保持霍尔木兹海峡开放，中国却从中获益
+6. 全球面临化肥危机，这些农民却有解决办法
+7. 沃伦·巴菲特对垃圾食品情有独钟，他的投资组合亦然
+8. 伯克希尔·哈撒韦亿万富翁投资者沃伦·巴菲特逝世，享年96岁
+9. Nvidia 的人工智能芯片是如何被走私进入中国的
+
+==============================
+
+1. 数十年来，沃伦·巴菲特举办“资本主义者的伍德斯托克”
+【摘要】每年，来自世界各地的投资者都会涌向美国内布拉斯加州，参加伯克希尔·哈撒韦公司年度会议，寻求“奥马哈先知”的智慧，也寻求群体归属感。
+【原标题】For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’
+【发布时间】2026-12-02T10:04:20.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
+
+------------------------------
+
+2. Nvidia 首席法务官将闭门出席国会作证
+【摘要】近十年来担任 Nvidia 总法律顾问的 Tim Teter，正处于围绕该公司的日益扩大的审视焦点之中。
+【原标题】Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors
+【发布时间】2026-12-02T10:04:07.000Z
+【链接】https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
+
+------------------------------
+
+3. 特朗普威胁加征更多关税，加拿大试图挽救一座汽车工厂
+【摘要】加拿大、安大略省和一家工会正与汽车制造商 Stellantis 谈判，试图撤销工厂出售决定并恢复生产。
+【原标题】With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant
+【发布时间】2026-12-02T10:03:05.000Z
+【链接】https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html
+
+------------------------------
+
+4. 硅谷的人工智能巨头已成为间谍的头号目标
+【摘要】甚至在黄仁勋丑闻之前，情报官员和大型科技公司就已担心外国对手带来的威胁日益加剧。特朗普政府对此几乎没有兴趣。
+【原标题】Silicon Valley’s A.I. Giants Have Become Prize Targets for Spies
+【发布时间】2026-12-02T10:02:56.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html
+
+------------------------------
+
+5. 美国正努力保持霍尔木兹海峡开放，中国却从中获益
+【摘要】中国通过该海峡进口的原油数量高于战前。流向印度和韩国的石油供应也已回升。
+【原标题】The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.
+【发布时间】2026-12-02T10:02:23.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html
+
+------------------------------
+
+6. 全球面临化肥危机，这些农民却有解决办法
+【摘要】印度南部一项大规模项目利用当地可用的天然成分，帮助农民避免了化肥短缺。
+【原标题】The World Has a Fertilizer Crisis. These Farmers Have a Solution.
+【发布时间】2026-12-02T10:01:12.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html
+
+------------------------------
+
+7. 沃伦·巴菲特对垃圾食品情有独钟，他的投资组合亦然
+【摘要】这位周二去世、享年96岁的亿万富翁投资者偏爱长期持有那些拥有忠实客户的强势品牌，就像他自己一样。
+【原标题】Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.
+【发布时间】2026-12-02T09:11:35.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html
+
+------------------------------
+
+8. 伯克希尔·哈撒韦亿万富翁投资者沃伦·巴菲特逝世，享年96岁
+【摘要】巴菲特是世界上最富有的人之一，他凭借敏锐的金融头脑和务实的投资理念，赢得了普通民众和华尔街的一致钦佩。
+【原标题】Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96
+【发布时间】2026-12-02T05:13:07.000Z
+【链接】https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html
+
+------------------------------
+
+9. Nvidia 的人工智能芯片是如何被走私进入中国的
+【摘要】尽管首席执行官黄仁勋声称这些人工智能系统太大，无法被走私，它们究竟是如何抵达中国的？我们的贸易与国际经济记者 Ana Swanson 介绍了目前已知的情况。
+【原标题】How Nvidia’s A.I. Chips Were Smuggled Into China
+【发布时间】2026-12-02T05:09:11.000Z
+【链接】https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html
