@@ -1,13 +1,7 @@
 {
-  "last_sent_sha": "6b19cfc7d8b0da25fd6152ce1eafe64bc789e222",
-  "last_window_key": "2026-12-01-morning",
+  "last_sent_sha": "35fb2c514acce198862ad4273446378307764cd6",
+  "last_window_key": "2026-12-02-afternoon",
   "sent_files": [
-    "rss/2026/11/2026-11-27-2305-ltn-799smt.txt",
-    "rss/2026/11/2026-11-28-0005-ltn-wwjkop.txt",
-    "rss/2026/11/2026-11-28-0015-asahi-headlines-qe99zm.txt",
-    "rss/2026/11/2026-11-28-0015-google-news-ygixbf.txt",
-    "rss/2026/11/2026-11-28-0015-yahoo-japan-vyinu0.txt",
-    "rss/2026/11/2026-11-28-0016-ft-world-cikdm1.txt",
     "rss/2026/11/2026-11-28-0025-nytimes-business-yerhz0.txt",
     "rss/2026/11/2026-11-28-0025-zaobao-china-42d6bc.txt",
     "rss/2026/11/2026-11-28-0025-zaobao-world-pr18q2.txt",
@@ -301,6 +295,12 @@
     "rss/2026/12/2026-12-01-0816-yahoo-japan-hoinwh.txt",
     "rss/2026/12/2026-12-01-0822-asahi-headlines-sgi31z.txt",
     "rss/2026/12/2026-12-01-0828-ft-world-eyr1qt.txt",
-    "rss/2026/12/2026-12-01-0834-newtalk-vnrx2y.txt"
+    "rss/2026/12/2026-12-01-0834-newtalk-vnrx2y.txt",
+    "rss/2026/12/2026-12-02-1405-ltn-dahc2z.txt",
+    "rss/2026/12/2026-12-02-1410-google-news-s2yp89.txt",
+    "rss/2026/12/2026-12-02-1422-asahi-headlines-iije6c.txt",
+    "rss/2026/12/2026-12-02-1428-ft-world-cxn7yp.txt",
+    "rss/2026/12/2026-12-02-1434-newtalk-8a7zhb.txt",
+    "rss/2026/12/2026-12-02-1505-ltn-24yxtl.txt"
   ]
 }
