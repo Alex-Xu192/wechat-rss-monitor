@@ -1,0 +1,106 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-03T16:45:10.089Z - 2026-12-03T22:45:10.089Z
+【数量】11
+
+【本邮件新闻标题汇总】
+1. 参院争议性听证会的要点：黄仁勋遭遇激烈质询
+2. 罕见订单帮助二手书商维持生计，引发对AI模型训练的质疑
+3. 特朗普称美联储主席致电赞扬美国经济强劲
+4. 黄仁勋在参议院作证时因与Alice Huang的关系遭到严厉质询
+5. 胡塞武装袭击石油和金融目标，沙特阿拉伯为经济苦战
+6. 黄仁勋如何运作成为硅谷最具影响力的交易撮合人
+7. 共和党人猛烈抨击英伟达CEO黄仁勋，加深与特朗普的裂痕
+8. 比特币因担忧人工智能攻击加密基础而暴跌
+9. 欧盟命令Meta保护用户免受Instagram和Facebook上的AI诈骗
+10. 更多就业机会和更少移民正在重塑劳动力市场
+11. 黄仁勋作证期间出现新的时间线矛盾
+
+==============================
+
+1. 参院争议性听证会的要点：黄仁勋遭遇激烈质询
+【摘要】对英伟达首席执行官的质询持续了大约三个小时，异常激烈。“你在这里没有可信度，”一名参议员告诉他。
+【原标题】Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO
+【发布时间】2026-12-03T22:21:30.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html
+
+------------------------------
+
+2. 罕见订单帮助二手书商维持生计，引发对AI模型训练的质疑
+【摘要】这些订单对卖家来说是意外之财，但一些人怀疑他们的书籍正被用于训练人工智能模型，而他们视这些模型为对自己生计的威胁。
+【原标题】Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training
+【发布时间】2026-12-03T21:46:45.000Z
+【链接】https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html
+
+------------------------------
+
+3. 特朗普称美联储主席致电赞扬美国经济强劲
+【摘要】尽管特朗普总统持续推动降低借贷成本，但美联储预计下周将加息。
+【原标题】Trump Said Fed Chairman Called Him to Laud Strong Economy
+【发布时间】2026-12-03T21:13:16.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html
+
+------------------------------
+
+4. 黄仁勋在参议院作证时因与Alice Huang的关系遭到严厉质询
+【摘要】英伟达首席执行官透露了他与Alice Huang关系的新细节，美国官员认为Alice Huang是中国情报机构的一名资产。
+【原标题】Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony
+【发布时间】2026-12-03T21:02:22.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html
+
+------------------------------
+
+5. 胡塞武装袭击石油和金融目标，沙特阿拉伯为经济苦战
+【摘要】该王国本年初对实现强劲增长以及在能源领域之外多元化取得进展充满乐观，但两场战争反而导致经济收缩和不确定性。
+【原标题】Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets
+【发布时间】2026-12-03T19:53:31.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html
+
+------------------------------
+
+6. 黄仁勋如何运作成为硅谷最具影响力的交易撮合人
+【摘要】预计本周四将在参议院听证会上作证的黄先生，已将自己塑造为科技行业人工智能热潮中的关键枢纽。
+【原标题】How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker
+【发布时间】2026-12-03T19:40:56.000Z
+【链接】https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html
+
+------------------------------
+
+7. 共和党人猛烈抨击英伟达CEO黄仁勋，加深与特朗普的裂痕
+【摘要】对英伟达首席执行官黄仁勋的严厉质询，以及要求商务部长霍华德·卢特尼克作出解释，与总统形成了鲜明决裂。
+【原标题】Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump
+【发布时间】2026-12-03T19:40:42.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html
+
+------------------------------
+
+8. 比特币因担忧人工智能攻击加密基础而暴跌
+【摘要】在联邦机构警告人工智能可能威胁数字资产依赖的系统后，这种加密货币周四一度跌至两年多来的最低水平。
+【原标题】Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption
+【发布时间】2026-12-03T19:23:05.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
+
+------------------------------
+
+9. 欧盟命令Meta保护用户免受Instagram和Facebook上的AI诈骗
+【摘要】欧盟官员表示，这家科技巨头没有妥善应对由人工智能生成的可能被用于“金融诈骗”的欺骗性广告。
+【原标题】Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook
+【发布时间】2026-12-03T19:11:33.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html
+
+------------------------------
+
+10. 更多就业机会和更少移民正在重塑劳动力市场
+【摘要】这些相互对立的力量可能对一些工人有利，尽管它们会导致关键领域出现短缺。
+【原标题】More Jobs and Fewer Immigrants Are Reshaping the Labor Market
+【发布时间】2026-12-03T18:58:48.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html
+
+------------------------------
+
+11. 黄仁勋作证期间出现新的时间线矛盾
+【摘要】摘要:
+【原标题】New timeline discrepancies emerge during Jensen Huang’s testimony.
+【发布时间】2026-12-03T17:38:36.000Z
+【链接】https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony
