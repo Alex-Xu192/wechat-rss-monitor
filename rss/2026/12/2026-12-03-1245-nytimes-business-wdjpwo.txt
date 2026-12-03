@@ -1,0 +1,43 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-02T22:45:10.100Z - 2026-12-03T04:45:10.100Z
+【数量】4
+
+【本邮件新闻标题汇总】
+1. 为偿还债务，特朗普媒体转向坚定盟友：加密货币公司
+2. 立法者称，黄仁勋及英伟达律师蒂姆·蒂特提供了相互矛盾的信息
+3. 卢特尼克计划就英伟达作证，特朗普表达支持
+4. 数百万特朗普儿童账户未领取，但已在收钱
+
+==============================
+
+1. 为偿还债务，特朗普媒体转向坚定盟友：加密货币公司
+【摘要】Truth Social的母公司表示，已从Coinbase和Blockchain.com获得4.5亿美元贷款
+【原标题】To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies
+【发布时间】2026-12-03T03:11:31.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html
+
+------------------------------
+
+2. 立法者称，黄仁勋及英伟达律师蒂姆·蒂特提供了相互矛盾的信息
+【摘要】本周，该公司首席执行官黄先生和总法律顾问蒂姆·蒂特被两个众议委员会连续盘问数小时。
+【原标题】Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say
+【发布时间】2026-12-03T02:36:17.000Z
+【链接】https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
+
+------------------------------
+
+3. 卢特尼克计划就英伟达作证，特朗普表达支持
+【摘要】商务部长霍华德·卢特尼克定于12月17日在参议院委员会宣誓作证，但闭门进行，此举推翻了他之前的拒绝。
+【原标题】Lutnick Plans to Testify on Nvidia as Trump Expresses His Support
+【发布时间】2026-12-02T23:15:54.000Z
+【链接】https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
+
+------------------------------
+
+4. 数百万特朗普儿童账户未领取，但已在收钱
+【摘要】特朗普政府表示，也称为530A账户的儿童储蓄工具已积累总计90亿美元。
+【原标题】Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money
+【发布时间】2026-12-02T23:05:37.000Z
+【链接】https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
