@@ -1,0 +1,34 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-03T04:45:10.081Z - 2026-12-03T10:45:10.081Z
+【数量】3
+
+【本邮件新闻标题汇总】
+1. Jensen Huang 如何在硅谷成为最有影响力的交易者？
+2. 一对情侣在拉斯维加斯庆祝25周年却被双倍收费？究竟是Avis还是银行？
+3. 不寻常的大批量订单帮助二手书店活下去，引发关于人工智能模型训练的疑问。
+
+==============================
+
+1. Jensen Huang 如何在硅谷成为最有影响力的交易者？
+【摘要】预计将于周四作证的Jensen Huang先生已将自己定位为科技行业人工智能繁荣的关键枢纽。
+【原标题】How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker
+【发布时间】2026-12-03T10:04:43.000Z
+【链接】https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html
+
+------------------------------
+
+2. 一对情侣在拉斯维加斯庆祝25周年却被双倍收费？究竟是Avis还是银行？
+【摘要】这对情侣在拉斯维加斯纪念日25周年时，借记卡出现了约1000美元的额外费用，究竟是Avis还是银行要怪？
+【原标题】Charged Twice for a Rental Car? What One Couple Learned After a $1,000 Mix-Up.
+【发布时间】2026-12-03T10:02:50.000Z
+【链接】https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html
+
+------------------------------
+
+3. 不寻常的大批量订单帮助二手书店活下去，引发关于人工智能模型训练的疑问。
+【摘要】这些异常的大批量订单是卖家的财富来源，但有人怀疑他们的书籍被用于训练人工智能模型，这被视为对其生计的威胁。
+【原标题】Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training
+【发布时间】2026-12-03T10:00:40.000Z
+【链接】https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html
