@@ -1,0 +1,133 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-03T10:45:10.094Z - 2026-12-03T16:45:10.094Z
+【数量】14
+
+【本邮件新闻标题汇总】
+1. 共和党猛烈抨击英伟达CEO黄仁勋，加深与特朗普的分歧
+2. 报告发现：因移民减少，美国人口将于2026年萎缩
+3. Hallmark将其圣诞影视帝国改编为舞台音乐剧
+4. 特朗普政府敦促加州勿禁石英台面
+5. 议员称：英伟达总法律顾问暗示中国军工企业协助塑造美国芯片规则
+6. 众议院议员称：英伟达首席律师暗示黄仁勋对Megaspeed知情更多
+7. 加密货币价格因担心AI攻击加密系统而暴跌
+8. 黄仁勋国会作证中最明显的矛盾
+9. 异常订单助旧书商维持生计，引发对AI模型训练的质疑
+10. 黄仁勋在华盛顿的“第二轮”较量
+11. 在准备好的发言中，黄仁勋称他和英伟达未违反任何法律
+12. Meta被命令保护用户免受Instagram和Facebook上AI诈骗侵害
+13. 议员称：黄仁勋和英伟达律师蒂姆·特特提供了相互矛盾的信息
+14. 英伟达间谍风波核心女性
+
+==============================
+
+1. 共和党猛烈抨击英伟达CEO黄仁勋，加深与特朗普的分歧
+【摘要】对英伟达掌门人黄仁勋的严厉质询，以及向商务部长霍华德·卢特尼克要求解释，标志着与总统的彻底决裂。
+【原标题】Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump
+【发布时间】2026-12-03T16:41:50.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html
+
+------------------------------
+
+2. 报告发现：因移民减少，美国人口将于2026年萎缩
+【摘要】尽管这一变化幅度不大，但若持续未来几年，可能对国家自我认同、经济和全球地位产生深远影响。
+【原标题】U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds
+【发布时间】2026-12-03T16:15:43.000Z
+【链接】https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html
+
+------------------------------
+
+3. Hallmark将其圣诞影视帝国改编为舞台音乐剧
+【摘要】由Hallmark明星乔纳森·本内特构思的18首歌现场秀将于明年在佛罗里达州首演，预计2028年开启全国巡演。
+【原标题】Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical
+【发布时间】2026-12-03T15:48:33.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html
+
+------------------------------
+
+4. 特朗普政府敦促加州勿禁石英台面
+【摘要】职业安全与健康管理局（OSHA）致信建议该州加强教育和检查，而非禁止一种与致命肺病相关的产品。
+【原标题】Trump Administration Urges California Not to Ban Quartz Countertops
+【发布时间】2026-12-03T15:03:18.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html
+
+------------------------------
+
+5. 议员称：英伟达总法律顾问暗示中国军工企业协助塑造美国芯片规则
+【摘要】无
+【原标题】Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.
+【发布时间】2026-12-03T14:52:43.000Z
+【链接】https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say
+
+------------------------------
+
+6. 众议院议员称：英伟达首席律师暗示黄仁勋对Megaspeed知情更多
+【摘要】无
+【原标题】Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.
+【发布时间】2026-12-03T14:21:32.000Z
+【链接】https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say
+
+------------------------------
+
+7. 加密货币价格因担心AI攻击加密系统而暴跌
+【摘要】比特币跌至两年多来最低点，联邦机构警告AI可能威胁加密货币赖以生存的系统。
+【原标题】Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems
+【发布时间】2026-12-03T14:16:14.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
+
+------------------------------
+
+8. 黄仁勋国会作证中最明显的矛盾
+【摘要】议员们分享了英伟达首席执行官周二接受采访的爆料。最引人注目的是，他声称对一名被指控走私芯片的关键客户知之甚少。
+【原标题】The Most Glaring Contradiction in Jensen Huang’s Interview With Congress
+【发布时间】2026-12-03T14:14:05.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html
+
+------------------------------
+
+9. 异常订单助旧书商维持生计，引发对AI模型训练的质疑
+【摘要】异常大宗订单为卖家带来意外之财。但一些人怀疑他们的书被用于训练他们视为生计威胁的人工智能模型。
+【原标题】Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training
+【发布时间】2026-12-03T13:39:41.000Z
+【链接】https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html
+
+------------------------------
+
+10. 黄仁勋在华盛顿的“第二轮”较量
+【摘要】陷入困境的英伟达CEO周四可能在国会山面临又一次严厉质询，内容涉及芯片与国家安全问题。
+【原标题】Round 2 in Washington for Jensen Huang
+【发布时间】2026-12-03T13:22:21.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html
+
+------------------------------
+
+11. 在准备好的发言中，黄仁勋称他和英伟达未违反任何法律
+【摘要】无
+【原标题】In prepared remarks, Jensen Huang says he and Nvidia broke no laws.
+【发布时间】2026-12-03T13:08:01.000Z
+【链接】https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws
+
+------------------------------
+
+12. Meta被命令保护用户免受Instagram和Facebook上AI诈骗侵害
+【摘要】欧盟官员表示，这家科技巨头未妥善应对由人工智能生成、可能被“用于金融诈骗”的欺诈性广告。
+【原标题】Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook
+【发布时间】2026-12-03T13:01:02.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html
+
+------------------------------
+
+13. 议员称：黄仁勋和英伟达律师蒂姆·特特提供了相互矛盾的信息
+【摘要】本周，公司首席执行官黄仁勋和总法律顾问蒂姆·特特接受了两个众议院委员会长达数小时的严厉质询。
+【原标题】Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say
+【发布时间】2026-12-03T11:51:26.000Z
+【链接】https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
+
+------------------------------
+
+14. 英伟达间谍风波核心女性
+【摘要】我们的记者讲述了关于Alice Huang的已知信息，美国官员认为她在与黄仁勋的婚外情期间对他进行了间谍活动。
+【原标题】The Woman at the Center of the Nvidia Spy Saga
+【发布时间】2026-12-03T11:00:10.000Z
+【链接】https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html
