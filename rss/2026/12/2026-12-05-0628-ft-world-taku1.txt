@@ -1,0 +1,52 @@
+Financial Times World - 中文新闻汇总
+
+【来源】Financial Times World
+【时间】2026-12-04T20:28:20.205Z - 2026-12-04T22:28:20.205Z
+【数量】5
+
+【本邮件新闻标题汇总】
+1. Anthropic 和 OpenAI 系统易受中国国家黑客攻击
+2. 英伟达股价暴跌，新的人工智能担忧令投资者惊慌
+3. 比特币跌破5万美元，因担忧人工智能可能攻破其安全性
+4. 特朗普称在黄仁勋证词中“未见任何犯罪行为”
+5. 美国最高法院允许对前士兵使用枪决
+
+==============================
+
+1. Anthropic 和 OpenAI 系统易受中国国家黑客攻击
+【摘要】审查发现，实验室缺乏足够的防护来抵御旨在窃取模型权重和其他敏感研究的复杂网络攻击
+【原标题】Anthropic and OpenAI systems vulnerable to Chinese state hackers
+【发布时间】2026-12-04T21:53:10.000Z
+【链接】https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1
+
+------------------------------
+
+2. 英伟达股价暴跌，新的人工智能担忧令投资者惊慌
+【摘要】美国薪资数据疲软后，两年期美国国债飙升
+【原标题】Nvidia stock tumbles as new AI concerns spook investors
+【发布时间】2026-12-04T21:51:25.000Z
+【链接】https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1
+
+------------------------------
+
+3. 比特币跌破5万美元，因担忧人工智能可能攻破其安全性
+【摘要】世界上最大的加密代币被认为具有独特脆弱性，因为没有单一个人或团体拥有决策权
+【原标题】Bitcoin plunges below $50,000 on fears AI could crack its security
+【发布时间】2026-12-04T21:38:03.000Z
+【链接】https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1
+
+------------------------------
+
+4. 特朗普称在黄仁勋证词中“未见任何犯罪行为”
+【摘要】美国总统在国会的一场艰难听证会后为英伟达首席执行官辩护
+【原标题】Trump says he ‘saw nothing criminal’ in Huang testimony
+【发布时间】2026-12-04T21:15:24.000Z
+【链接】https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1
+
+------------------------------
+
+5. 美国最高法院允许对前士兵使用枪决
+【摘要】纳达尔·马利克·哈桑定于周六执行死刑，罪名是2009年在德克萨斯州胡德堡杀死13人
+【原标题】US Supreme Court allows firing squad execution of former soldier
+【发布时间】2026-12-04T20:47:13.000Z
+【链接】https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1
