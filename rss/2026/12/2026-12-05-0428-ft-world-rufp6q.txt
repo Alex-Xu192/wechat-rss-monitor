@@ -1,0 +1,34 @@
+Financial Times World - 中文新闻汇总
+
+【来源】Financial Times World
+【时间】2026-12-04T18:28:20.218Z - 2026-12-04T20:28:20.218Z
+【数量】3
+
+【本邮件新闻标题汇总】
+1. Anthropic and OpenAI系统容易受到中国国家黑客攻击
+2. Nvidia股价因新的AI担忧而大跌
+3. John Bolton因非法处理机密文件被判处六个月监禁
+
+==============================
+
+1. Anthropic and OpenAI系统容易受到中国国家黑客攻击
+【摘要】评审发现实验室缺乏足够的防护，无法抵御旨在窃取模型权重和其他敏感研究的复杂网络攻击
+【原标题】Anthropic and OpenAI systems vulnerable to Chinese state hackers
+【发布时间】2026-12-04T20:00:08.000Z
+【链接】https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1
+
+------------------------------
+
+2. Nvidia股价因新的AI担忧而大跌
+【摘要】两年期国债在薪资数据疲弱后上涨
+【原标题】Nvidia stock tumbles as new AI concerns spook investors
+【发布时间】2026-12-04T19:39:28.000Z
+【链接】https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1
+
+------------------------------
+
+3. John Bolton因非法处理机密文件被判处六个月监禁
+【摘要】司法部曾请求美国地区法官命令前任特朗普官员服刑五年
+【原标题】John Bolton sentenced to six months in prison for mishandling classified documents
+【发布时间】2026-12-04T18:36:42.000Z
+【链接】https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1
