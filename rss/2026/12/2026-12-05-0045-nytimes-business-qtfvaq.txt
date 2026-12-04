@@ -1,0 +1,106 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-04T10:45:10.107Z - 2026-12-04T16:45:10.107Z
+【数量】11
+
+【本邮件新闻标题汇总】
+1. 就业与科技行业担忧拖累股市下跌
+2. 失业率下降与招聘减少如何并存
+3. 硅谷的间谍问题不止于英伟达。
+4. 对黄仁勋的公开质询
+5. 你应该买入英伟达股票吗？其他股票提供更稳定的回报。
+6. 以下是最新情况。
+7. 你即将支付最后一笔房贷。接下来呢？
+8. 尽管就业增长疲软，美联储仍专注于通胀
+9. 加州法官可能在种族主义案中作出不利于特斯拉的裁决
+10. 国会还没放过黄仁勋
+11. 诈骗、诉讼和数据中心：与爱丽丝·黄结婚的男子
+
+==============================
+
+1. 就业与科技行业担忧拖累股市下跌
+【摘要】标普500指数受科技公司拖累走低。
+【原标题】Stocks Drop on Jobs and Tech Sector Worries
+【发布时间】2026-12-04T16:38:48.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
+
+------------------------------
+
+2. 失业率下降与招聘减少如何并存
+【摘要】美国人口轨迹的变化正在影响劳动力队伍的构成。
+【原标题】How a Falling Unemployment Rate Squares With a Drop in Hiring
+【发布时间】2026-12-04T16:22:59.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html
+
+------------------------------
+
+3. 硅谷的间谍问题不止于英伟达。
+【摘要】无
+【原标题】Silicon Valley’s spying problem goes beyond Nvidia.
+【发布时间】2026-12-04T15:49:47.000Z
+【链接】https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/silicon-valleys-spying-problem-goes-beyond-nvidia
+
+------------------------------
+
+4. 对黄仁勋的公开质询
+【摘要】重新出任英伟达首席执行官的黄仁勋面对约三小时的激烈质询。以下是事件经过。
+【原标题】The Public Interrogation of Jensen Huang
+【发布时间】2026-12-04T15:08:50.000Z
+【链接】https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html
+
+------------------------------
+
+5. 你应该买入英伟达股票吗？其他股票提供更稳定的回报。
+【摘要】我们的专栏作者表示，英伟达这类“成长型”公司的吸引力已经减弱，而宝洁这类稳健的“价值型”股票则持续上涨。
+【原标题】Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.
+【发布时间】2026-12-04T14:50:36.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
+
+------------------------------
+
+6. 以下是最新情况。
+【摘要】无
+【原标题】Here’s the latest.
+【发布时间】2026-12-04T14:17:46.000Z
+【链接】https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest
+
+------------------------------
+
+7. 你即将支付最后一笔房贷。接下来呢？
+【摘要】你可以奖励自己。但之后要确保有足够现金支付房屋维修费用。或者考虑偿还信用卡债务。
+【原标题】You’re About to Make Your Last Mortgage Payment. Now What?
+【发布时间】2026-12-04T14:00:04.000Z
+【链接】https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html
+
+------------------------------
+
+8. 尽管就业增长疲软，美联储仍专注于通胀
+【摘要】预计美联储将在下周举行的2026年最后一次会议上进行今年第二次加息。
+【原标题】Despite Lackluster Job Gains, Fed Remains Focused on Inflation
+【发布时间】2026-12-04T13:55:06.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html
+
+------------------------------
+
+9. 加州法官可能在种族主义案中作出不利于特斯拉的裁决
+【摘要】一名法官表示，他很可能认定该公司在其旧金山湾区的工厂纵容了辱骂行为和歧视。
+【原标题】California Judge Likely to Rule Against Tesla in Racism Case
+【发布时间】2026-12-04T13:28:34.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html
+
+------------------------------
+
+10. 国会还没放过黄仁勋
+【摘要】议员们可能再次传唤英伟达首席执行官，就他和公司对其芯片被走私进入中国一事知道多少提出更多问题。
+【原标题】Congress Isn’t Done With Jensen Huang
+【发布时间】2026-12-04T12:55:00.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html
+
+------------------------------
+
+11. 诈骗、诉讼和数据中心：与爱丽丝·黄结婚的男子
+【摘要】康伟在中国金融的灰色地带经营了二十年。他从失败的交易和欺诈指控中走出，建起了处于英伟达间谍风波核心的数据中心。
+【原标题】Scams, Lawsuits and Data Centers: The Man Married to Alice Huang
+【发布时间】2026-12-04T12:12:41.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html
