@@ -1,0 +1,79 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-04T04:45:10.083Z - 2026-12-04T10:45:10.083Z
+【数量】8
+
+【本邮件新闻标题汇总】
+1. 科技股是否划算 还是将面临困境？
+2. 诈骗、诉讼与数据中心：与 Alice Huang 结婚的男人
+3. 如何将滑雪装备送到山上
+4. “代币化”股票，加密行业的梦想，已登陆华尔街。
+5. 别小看“Bloomies”
+6. 比特币因担忧人工智能攻击加密基础而暴跌
+7. 世界面临肥料危机，这些农民提供解决方案。
+8. 特朗普称联邦主席致电称赞强劲经济
+
+==============================
+
+1. 科技股是否划算 还是将面临困境？
+【摘要】像 Nvidia 这类“成长”公司的吸引力已减弱，而像 Procter & Gamble 这类稳健的“价值”股却在走强，专栏作家表示。
+【原标题】Are Tech Stocks a Bargain or Are They Heading for Trouble?
+【发布时间】2026-12-04T10:02:48.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
+
+------------------------------
+
+2. 诈骗、诉讼与数据中心：与 Alice Huang 结婚的男人
+【摘要】康威在中方金融灰色地带操作了二十年。他从失败的交易和欺诈指控中脱颖而出，建立了 Nvidia 间谍丑闻核心的数据中心。
+【原标题】Scams, Lawsuits and Data Centers: The Man Married to Alice Huang
+【发布时间】2026-12-04T10:02:06.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html
+
+------------------------------
+
+3. 如何将滑雪装备送到山上
+【摘要】无论是自驾、乘飞机还是使用快递服务，关于运输装备的实用技巧。
+【原标题】How to Get Your Ski Gear to the Mountain
+【发布时间】2026-12-04T10:01:01.000Z
+【链接】https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html
+
+------------------------------
+
+4. “代币化”股票，加密行业的梦想，已登陆华尔街。
+【摘要】包括前纽约州州长安德鲁·库奥领衔的一家公司在最近开始交易“代币”，即美国股票的数字克隆版。
+【原标题】‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.
+【发布时间】2026-12-04T10:00:49.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html
+
+------------------------------
+
+5. 别小看“Bloomies”
+【摘要】巴尼斯已关闭。萨克斯、尼曼·马库斯和伯格多夫·古德曼不久前才脱离破产。但布隆戴尔正准备迎接时机。
+【原标题】Don’t Count Out ‘Bloomies’
+【发布时间】2026-12-04T10:00:28.000Z
+【链接】https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html
+
+------------------------------
+
+6. 比特币因担忧人工智能攻击加密基础而暴跌
+【摘要】在联邦机构警告人工智能可能威胁数字资产依赖的系统后，比特币跌至两年多以来的最低点。
+【原标题】Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption
+【发布时间】2026-12-04T09:34:51.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
+
+------------------------------
+
+7. 世界面临肥料危机，这些农民提供解决方案。
+【摘要】在印度南部的大规模计划中，利用当地可得的天然原料，农民摆脱了肥料短缺。
+【原标题】The World Has a Fertilizer Crisis. These Farmers Have a Solution.
+【发布时间】2026-12-04T06:37:37.000Z
+【链接】https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html
+
+------------------------------
+
+8. 特朗普称联邦主席致电称赞强劲经济
+【摘要】尽管特朗普持续推动降低借贷成本，联邦储备局预计下周将加息。
+【原标题】Trump Said Fed Chairman Called Him to Laud Strong Economy
+【发布时间】2026-12-04T04:52:09.000Z
+【链接】https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html
