@@ -1,0 +1,88 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-04T16:45:10.078Z - 2026-12-04T22:45:10.078Z
+【数量】9
+
+【本邮件新闻标题汇总】
+1. 就业市场保持现状，缩减的劳动力与招聘下降相遇
+2. 是否应该购买Nvidia股票？其他股票提供更稳健的回报。
+3. 今日股市：因技术行业担忧，股票下跌
+4. Christine Lagarde 接受达沃斯论坛新职务
+5. Alice Huang 是谁，Nvidia 间谍丑闻中的关键人物？
+6. 以下是最新
+7. 特朗普和肯尼迪如何推翻F.D.A.科学家在产品安全方面的决定
+8. 诈骗、诉讼与数据中心：与 Alice Huang 婚外的男子
+9. Silicon Valley 的间谍问题超越了 Nvidia。
+
+==============================
+
+1. 就业市场保持现状，缩减的劳动力与招聘下降相遇
+【摘要】雇主在11月裁员，失业率下降，显示即便就业创造乏力，劳动力供给也十分紧缺。
+【原标题】Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring
+【发布时间】2026-12-04T22:01:05.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html
+
+------------------------------
+
+2. 是否应该购买Nvidia股票？其他股票提供更稳健的回报。
+【摘要】像Nvidia这类“成长”公司的吸引力已减弱，而像Procter & Gamble这类稳健的“价值”股票却在走强，我们的专栏作家表示。
+【原标题】Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.
+【发布时间】2026-12-04T21:12:38.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
+
+------------------------------
+
+3. 今日股市：因技术行业担忧，股票下跌
+【摘要】市场受Nvidia及其他科技公司拖累而下跌，投资者因劳动力市场数据弱于预期而受到惊骇。
+【原标题】Stock Market Today: Stocks Drop on Tech Sector Worries
+【发布时间】2026-12-04T21:05:12.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
+
+------------------------------
+
+4. Christine Lagarde 接受达沃斯论坛新职务
+【摘要】World Economic Forum 表示，拉加德女士，即将卸任的欧洲中央银行行长，已被授予最高职位，并可能于三月开始任职。
+【原标题】Christine Lagarde Lands a New Job Running the Davos Forum
+【发布时间】2026-12-04T18:17:50.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html
+
+------------------------------
+
+5. Alice Huang 是谁，Nvidia 间谍丑闻中的关键人物？
+【摘要】Alice Huang 是谁，Nvidia 间谍丑闻中的关键人物？
+【原标题】Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?
+【发布时间】2026-12-04T17:35:15.000Z
+【链接】https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal
+
+------------------------------
+
+6. 以下是最新
+【摘要】以下是最新
+【原标题】Here’s the latest.
+【发布时间】2026-12-04T17:33:02.000Z
+【链接】https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned
+
+------------------------------
+
+7. 特朗普和肯尼迪如何推翻F.D.A.科学家在产品安全方面的决定
+【摘要】这些行动代表了对本应保持非政治化、以科学为导向的机构的异常干预程度。
+【原标题】How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety
+【发布时间】2026-12-04T17:26:04.000Z
+【链接】https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html
+
+------------------------------
+
+8. 诈骗、诉讼与数据中心：与 Alice Huang 婚外的男子
+【摘要】康威在中国金融灰色地带操作二十年，从失败的交易和欺诈指控中脱颖而出，建立了 Nvidia 间谍丑闻核心的数据中心。
+【原标题】Scams, Lawsuits and Data Centers: The Man Married to Alice Huang
+【发布时间】2026-12-04T17:15:03.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html
+
+------------------------------
+
+9. Silicon Valley 的间谍问题超越了 Nvidia。
+【摘要】Silicon Valley 的间谍问题超越了 Nvidia。
+【原标题】Silicon Valley’s spying problem goes beyond Nvidia.
+【发布时间】2026-12-04T16:46:12.000Z
+【链接】https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/silicon-valleys-spying-problem-goes-beyond-nvidia
