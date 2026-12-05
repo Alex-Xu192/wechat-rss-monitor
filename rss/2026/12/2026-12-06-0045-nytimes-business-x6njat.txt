@@ -1,0 +1,43 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-05T10:45:10.083Z - 2026-12-05T16:45:10.083Z
+【数量】4
+
+【本邮件新闻标题汇总】
+1. 异常订单帮助二手书商维持经营，也引发对人工智能模型训练的质疑
+2. Uncrustables宣布可能短缺，引发恐慌
+3. Skydance迎来新任联席首席执行官，有人称他为“终结者”
+4. 美国职业棒球大联盟再次陷入痛苦的停摆，这次华尔街也成了参与者
+
+==============================
+
+1. 异常订单帮助二手书商维持经营，也引发对人工智能模型训练的质疑
+【摘要】这些订单对卖家来说是意外之财，但一些人怀疑自己的书被用于训练人工智能模型，而他们认为这威胁到自己的生计。
+【原标题】Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training
+【发布时间】2026-12-05T13:49:59.000Z
+【链接】https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html
+
+------------------------------
+
+2. Uncrustables宣布可能短缺，引发恐慌
+【摘要】生产这款花生酱果酱零食的斯马克公司表示难以跟上需求，这加剧了家长、运动员和其他人的担忧。
+【原标题】Uncrustables Announced a Possible Shortage. Cue Panic.
+【发布时间】2026-12-05T13:47:08.000Z
+【链接】https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html
+
+------------------------------
+
+3. Skydance迎来新任联席首席执行官，有人称他为“终结者”
+【摘要】当大卫·埃里森需要有人来清理他混乱的合并交易时，他求助于伊农·克雷兹——一位以削减成本著称、行事果断的高管。
+【原标题】Skydance Has a New Co-C.E.O. Some Call Him the Terminator.
+【发布时间】2026-12-05T13:13:50.000Z
+【链接】https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html
+
+------------------------------
+
+4. 美国职业棒球大联盟再次陷入痛苦的停摆，这次华尔街也成了参与者
+【摘要】球队老板们的动机各不相同。
+【原标题】M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.
+【发布时间】2026-12-05T13:00:07.000Z
+【链接】https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html
