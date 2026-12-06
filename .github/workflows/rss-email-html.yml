@@ -1,14 +1,8 @@
 name: RSS Email
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - "rss/**/*.txt"
-  schedule:
-    # Backup cron in case no push happens during the window
-    - cron: "*/30 0-2,6-8,12-14 * * *"
+  # Automatic 163 SMTP email triggers disabled (2026-12-06):
+  # 163 anti-spam blocks large multi-link RSS digests; replaced by direct local GitHub export.
   workflow_dispatch:
 
 concurrency:
