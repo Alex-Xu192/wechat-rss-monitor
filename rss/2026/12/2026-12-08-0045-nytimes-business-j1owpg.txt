@@ -1,0 +1,70 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-07T10:45:10.165Z - 2026-12-07T16:45:10.165Z
+【数量】7
+
+【本邮件新闻标题汇总】
+1. Elizabeth Warren 回归，准备迎战特朗普与企业美国
+2. A24，因“You Can See Everything”而闻名的工作室筹集4亿美元
+3. Jensen Huang 如何避免对价值数十亿美元的Nvidia股份纳税
+4. Tesla 与 SpaceX 结束合并谈判，因公司在估值上分歧
+5. 一次2000美元的NFL赛事之旅可能会打乱家庭预算
+6. 新闻公司计划以3300万美元收购Letterboxd
+7. 预测 SpaceX 和 Tesla 的命运
+
+==============================
+
+1. Elizabeth Warren 回归，准备迎战特朗普与企业美国
+【摘要】这位来自马萨诸塞州的民主党人有望领导强大的参议院银行委员会，深入探讨人工智能风险以及特朗普政府对监管的撤销。
+【原标题】Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America
+【发布时间】2026-12-07T16:19:46.000Z
+【链接】https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html
+
+------------------------------
+
+2. A24，因“You Can See Everything”而闻名的工作室筹集4亿美元
+【摘要】新一轮融资估值将A24（也因惊悚片“Backrooms”）定为约50亿美元。
+【原标题】A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million
+【发布时间】2026-12-07T16:12:31.000Z
+【链接】https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html
+
+------------------------------
+
+3. Jensen Huang 如何避免对价值数十亿美元的Nvidia股份纳税
+【摘要】Nvidia首席执行官已将价值数十亿美元的股份藏在设计用于规避遗产税的车辆中。
+【原标题】How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares
+【发布时间】2026-12-07T15:18:30.000Z
+【链接】https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html
+
+------------------------------
+
+4. Tesla 与 SpaceX 结束合并谈判，因公司在估值上分歧
+【摘要】该交易本可整合埃隆·马斯克的商业帝国，但根据公告，双方未能达成条款。
+【原标题】Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation
+【发布时间】2026-12-07T15:09:32.000Z
+【链接】https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
+
+------------------------------
+
+5. 一次2000美元的NFL赛事之旅可能会打乱家庭预算
+【摘要】门票价格居高不下。球场食品和饮料价格令人震惊。成为体育迷意味着高昂的开支。
+【原标题】A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget
+【发布时间】2026-12-07T15:04:55.000Z
+【链接】https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html
+
+------------------------------
+
+6. 新闻公司计划以3300万美元收购Letterboxd
+【摘要】新闻公司表示，该平台将继续免费供数百万热爱电影的用户使用，以分享影评和推荐。
+【原标题】New York Times Co. to Buy Letterboxd for $330 Million
+【发布时间】2026-12-07T14:26:44.000Z
+【链接】https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html
+
+------------------------------
+
+7. 预测 SpaceX 和 Tesla 的命运
+【摘要】两家公司因估值及其他问题结束了合并谈判。但这真的标志着合并的终结吗？
+【原标题】Gaming Out the Fates of SpaceX and Tesla
+【发布时间】2026-12-07T12:57:15.000Z
+【链接】https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html
