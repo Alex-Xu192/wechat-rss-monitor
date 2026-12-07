@@ -1,0 +1,79 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-07T16:45:10.101Z - 2026-12-07T22:45:10.101Z
+【数量】8
+
+【本邮件新闻标题汇总】
+1. Tesla和SpaceX因估值分歧终止合并谈判
+2. 住房昂贵，繁文缛节让问题更糟。人工智能能帮忙吗？
+3. Babylist拓展门店和媒体业务，以在母婴网红时代竞争
+4. 这些经典汽车也有一把秘密武器
+5. 就业市场原地踏步，因劳动力缩减与招聘减少
+6. 食品银行也需要蛋白质。一群野牛能提供帮助吗？
+7. 对黄仁勋的公开质询
+8. 伊丽莎白·沃伦回归，准备迎战特朗普与美国企业界
+
+==============================
+
+1. Tesla和SpaceX因估值分歧终止合并谈判
+【摘要】这笔交易本可整合埃隆·马斯克的商业帝国，但据文件显示，双方未能就条款达成一致。
+【原标题】Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation
+【发布时间】2026-12-07T21:50:53.000Z
+【链接】https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
+
+------------------------------
+
+2. 住房昂贵，繁文缛节让问题更糟。人工智能能帮忙吗？
+【摘要】政府低效是住房建设进程缓慢的罪魁祸首。现在，公司们正试图推销人工智能解决方案，以清理官僚主义的泥淖。
+【原标题】Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?
+【发布时间】2026-12-07T20:50:17.000Z
+【链接】https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html
+
+------------------------------
+
+3. Babylist拓展门店和媒体业务，以在母婴网红时代竞争
+【摘要】面向新手和准父母的零售商越来越多地制作播客，并为网红提供空间来制作社交视频。
+【原标题】Babylist Expands to Stores and Media to Compete in the Momfluencer Era
+【发布时间】2026-12-07T19:35:51.000Z
+【链接】https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
+
+------------------------------
+
+4. 这些经典汽车也有一把秘密武器
+【摘要】复古车辆正在通过电动机获得新生，一个新兴产业正在崛起，帮助决心自行改装的DIY爱好者亲自动手改造。
+【原标题】These Classic Cars Also Have a Secret Weapon
+【发布时间】2026-12-07T19:06:03.000Z
+【链接】https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html
+
+------------------------------
+
+5. 就业市场原地踏步，因劳动力缩减与招聘减少
+【摘要】雇主在11月削减了工作岗位，而失业率下降，显示出即使在疲软的就业创造下，劳动力供应依然紧张。
+【原标题】Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring
+【发布时间】2026-12-07T18:52:37.000Z
+【链接】https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html
+
+------------------------------
+
+6. 食品银行也需要蛋白质。一群野牛能提供帮助吗？
+【摘要】随着越来越多的美国人难以养活家庭，牧场主正积极捐赠肉类，甚至牲畜，给当地的食品储藏室。
+【原标题】Food Banks Need Protein, Too. Will a Herd of Bison Help?
+【发布时间】2026-12-07T18:47:09.000Z
+【链接】https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html
+
+------------------------------
+
+7. 对黄仁勋的公开质询
+【摘要】黄仁勋，这位Nvidia的复职首席执行官，接受了约三小时的激烈质询。以下是事情经过。
+【原标题】The Public Interrogation of Jensen Huang
+【发布时间】2026-12-07T18:44:32.000Z
+【链接】https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html
+
+------------------------------
+
+8. 伊丽莎白·沃伦回归，准备迎战特朗普与美国企业界
+【摘要】这位来自马萨诸塞州的民主党人有望领导强大的参议院银行委员会，调查人工智能的风险以及特朗普政府放宽监管的举措。
+【原标题】Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America
+【发布时间】2026-12-07T18:24:15.000Z
+【链接】https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html
