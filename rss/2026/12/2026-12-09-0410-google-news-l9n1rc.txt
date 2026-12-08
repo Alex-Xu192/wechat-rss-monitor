@@ -1,0 +1,52 @@
+Google News - 中文新闻汇总
+
+【来源】Google News
+【时间】2026-12-08T18:10:28.180Z - 2026-12-08T20:10:28.180Z
+【数量】5
+
+【本邮件新闻标题汇总】
+1. 美国指控一名高管协助Megaspeed将英伟达芯片转运至中国 - 纽约时报
+2. 使用GLP-1期间让生活更轻松的4种方法 - 华盛顿邮报
+3. 股市今日：特斯拉在与SpaceX谈判破裂后继续下滑 — 实时更新 - WSJ
+4. 使用Claude在公开望远镜数据中寻找新的矮行星候选者 - Anthropic
+5. NFL第14周实力榜：爱国者队上升，孟加拉虎队下跌，但49人队是否不可避免？ - The Athletic - 纽约时报
+
+==============================
+
+1. 美国指控一名高管协助Megaspeed将英伟达芯片转运至中国 - 纽约时报
+【摘要】美国指控一名高管协助Megaspeed将英伟达芯片转运至中国 纽约时报
+【原标题】U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China - The New York Times
+【发布时间】2026-12-08T19:32:42.000Z
+【链接】https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0FyMzRaWnpiOXI5TkN4RXFoN2xYLXVkMkU5aXNlN1dPSkVXRjFWcDRHbng0MWNpYWVzeEZJYWc2bVFFSUMxTmRnQURNMUZpa3NnMjFVSl9DSURuSkstZEZGMWUtemY1NXBVc2RDUUM0elpKU19KZ3J2dkxSbFRvVV9vUFlQTjJRNVVCbElxb25Mdmw1eWc?oc=5
+
+------------------------------
+
+2. 使用GLP-1期间让生活更轻松的4种方法 - 华盛顿邮报
+【摘要】使用GLP-1期间让生活更轻松的4种方法 华盛顿邮报
+【原标题】4 ways to make life on a GLP-1 easier - The Washington Post
+【发布时间】2026-12-08T19:28:29.000Z
+【链接】https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3Z4MFcyRXp6LWxfNnEtVkF6VjZsLWlidU9IUk11WTFDUnF6QnltbmszSW9nQ3NoaHU3Um1nUmtNaGdtLS0tOHFoUjNWQkk5ZDRxM01HbEd4OXpiZVhXZjl2V3gxem13c0NYQUE4RjVhdENrb3NxM1NkX1pzVFE1WGhVOFMxUQ?oc=5
+
+------------------------------
+
+3. 股市今日：特斯拉在与SpaceX谈判破裂后继续下滑 — 实时更新 - WSJ
+【摘要】股市今日：特斯拉在与SpaceX谈判破裂后继续下滑 — 实时更新 WSJ
+【原标题】Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks — Live Updates - WSJ
+【发布时间】2026-12-08T19:20:00.000Z
+【链接】https://news.google.com/rss/articles/CBMihwFBVV95cUxNYW82VEp5UXFiVzI0bElmVjdvYnBNZld0U1Q1cHZrd19Idk5tR2c5UmJpQzVIVk5rSlVVdEJ4aEJ5c1Q4eWJuUl83dTdzbmJJcDQ1NGNkVkIzOWtJVXBObHdnMThxTzRINnpONnJQZDQtMVZvZ2FEZDdGak1Ib0JVWHNRZ1kyWm8?oc=5
+
+------------------------------
+
+4. 使用Claude在公开望远镜数据中寻找新的矮行星候选者 - Anthropic
+【摘要】使用Claude在公开望远镜数据中寻找新的矮行星候选者 Anthropic
+【原标题】Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic
+【发布时间】2026-12-08T19:04:10.000Z
+【链接】https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5
+
+------------------------------
+
+5. NFL第14周实力榜：爱国者队上升，孟加拉虎队下跌，但49人队是否不可避免？ - The Athletic - 纽约时报
+【摘要】NFL第14周实力榜：爱国者队上升，孟加拉虎队下跌，但49人队是否不可避免？ - The Athletic 纽约时报
+【原标题】NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable? - The Athletic - The New York Times
+【发布时间】2026-12-08T18:24:29.000Z
+【链接】https://news.google.com/rss/articles/CBMisAFBVV95cUxQdW5TUW8xd3l5bHlJVWUybWJuUFEzNlZZWnJFSHg0U2pjZS00NEtmNW9ETGpNTG1ITm5YTTQ3aUk3MDBXQ3VNNHhKbEVzMlJZNi1mZDRsSVNkajF5bzVudGpRT0hvMG9SNjJmdlhVYkZzUXpGdEFpYWpWTWdhU29DY1V4M1RLVkZENGpkZXFEQXkwa0xaWnlwY2FkZ3JBdW9yMGx4ck5xU2JtWThURUozZA?oc=5
