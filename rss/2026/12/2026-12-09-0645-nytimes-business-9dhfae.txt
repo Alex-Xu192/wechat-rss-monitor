@@ -1,0 +1,52 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-08T16:45:10.111Z - 2026-12-08T22:45:10.111Z
+【数量】5
+
+【本邮件新闻标题汇总】
+1. 美国指控高管协助 Megaspeed 将英伟达芯片转移至中国
+2. 劳工部敲定允许 401(k) 计划进行风险较高投资的规则
+3. 可持续购物小贴士
+4. 送给自己的成人礼物：附赠周边的儿童餐
+5. 卡塔尔天然气油轮遇袭引发对海湾风险的新担忧
+
+==============================
+
+1. 美国指控高管协助 Megaspeed 将英伟达芯片转移至中国
+【摘要】一名高管被指控代表 Megaspeed 工作以转移英伟达芯片，这是自曝光英伟达首席执行官与一名涉嫌中国情报资产有染以来的首起刑事指控。
+【原标题】U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China
+【发布时间】2026-12-08T22:41:30.000Z
+【链接】https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
+------------------------------
+
+2. 劳工部敲定允许 401(k) 计划进行风险较高投资的规则
+【摘要】该规则为计划管理员铺平了道路，使其能够在职场退休计划的投资菜单中提供私人信贷、加密货币和其他另类投资。
+【原标题】Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s
+【发布时间】2026-12-08T22:13:36.000Z
+【链接】https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html
+
+------------------------------
+
+3. 可持续购物小贴士
+【摘要】如何在不超支的情况下购买更环保的商品。
+【原标题】Sustainable Shopping Tips
+【发布时间】2026-12-08T19:54:36.000Z
+【链接】https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html
+
+------------------------------
+
+4. 送给自己的成人礼物：附赠周边的儿童餐
+【摘要】“小鬼当家”袜子、“花生漫画”和“弗罗斯蒂”毛线帽。多家快餐连锁店推出的节日主题套餐盒在成年人中颇受欢迎。
+【原标题】A Grown-Up Gift for Yourself This Season: Kids Meals With a Side of Merch
+【发布时间】2026-12-08T17:42:15.000Z
+【链接】https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html
+
+------------------------------
+
+5. 卡塔尔天然气油轮遇袭引发对海湾风险的新担忧
+【摘要】卡塔尔谴责伊朗发动袭击，分析人士担心这可能阻碍近期波斯湾液化天然气出口量的增长势头。
+【原标题】Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf
+【发布时间】2026-12-08T17:06:06.000Z
+【链接】https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html
