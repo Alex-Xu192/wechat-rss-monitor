@@ -1,0 +1,52 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-08T04:45:10.081Z - 2026-12-08T10:45:10.081Z
+【数量】5
+
+【本邮件新闻标题汇总】
+1. 儿童餐获得成人式改动：汉堡、薯条和一份商品
+2. 为什么中国的电动汽车在欧洲如此受欢迎
+3. 巴基斯坦能否兑现保护关键行业的承诺？
+4. 纽约时报就 SpaceX 的 A.I. 部门因版权侵权起诉
+5. 建设了日本经济的女性现在难以维持生计
+
+==============================
+
+1. 儿童餐获得成人式改动：汉堡、薯条和一份商品
+【摘要】“Home Alone” 的袜子。“Peanuts” 和 “Frosty” 的针织帽。多家快餐连锁店提供节日主题的餐食盒，这些餐食盒已在成年人中流行起来。
+【原标题】Kid’s Meals Get an Adult Twist: Burgers, Fries and a Side of Merch
+【发布时间】2026-12-08T10:02:41.000Z
+【链接】https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html
+
+------------------------------
+
+2. 为什么中国的电动汽车在欧洲如此受欢迎
+【摘要】意大利讲述了这个故事：菲特已成立127年，但 Leapmotor 的微型 T03，大约27个月前抵达，已迅速成为该国最畅销的电动汽车。
+【原标题】Why China’s Electric Cars Are So Popular in Europe
+【发布时间】2026-12-08T10:01:45.000Z
+【链接】https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html
+
+------------------------------
+
+3. 巴基斯坦能否兑现保护关键行业的承诺？
+【摘要】对 Reko Diq 铜金矿项目的 brutal attack 袭击可能破坏巴基斯坦吸引美国和其他国家外国投资的努力。
+【原标题】Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?
+【发布时间】2026-12-08T10:00:36.000Z
+【链接】https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html
+
+------------------------------
+
+4. 纽约时报就 SpaceX 的 A.I. 部门因版权侵权起诉
+【摘要】诉讼是纽约时报对未经授权使用其新闻文章来开发和部署生成式 A.I. 的最新法律挑战。
+【原标题】The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement
+【发布时间】2026-12-08T06:32:20.000Z
+【链接】https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html
+
+------------------------------
+
+5. 建设了日本经济的女性现在难以维持生计
+【摘要】数十年低收入导致了一代日本女性收入微薄的养老金。通货膨胀使他们的退休生活更加不稳定。
+【原标题】The Women Who Built Japan’s Economy Now Struggle to Get By
+【发布时间】2026-12-08T05:00:16.000Z
+【链接】https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html
