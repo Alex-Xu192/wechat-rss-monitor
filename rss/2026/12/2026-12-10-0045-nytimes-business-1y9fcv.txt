@@ -1,0 +1,97 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-09T10:45:10.086Z - 2026-12-09T16:45:10.086Z
+【数量】10
+
+【本邮件新闻标题汇总】
+1. 数字忧虑之下，柯达押注重启微缩胶片
+2. 完成5000台手术后，一名外科医生面临新挑战：退休
+3. 本季送给自己的成人礼物：附带周边商品的儿童套餐
+4. 俄罗斯在印度的石油前哨如何将燃料运回本国
+5. 爱泼斯坦档案中失踪的这些文件
+6. 冒充飞行员骗取245次免费航班的男子被判监禁6个月
+7. 美国指控一名高管协助Megaspeed将Nvidia芯片转运至中国
+8. 中国、间谍与人工智能
+9. 国防科技初创公司与陆军达成协议，重新设计军用零部件
+10. 围绕加密的恐慌内幕
+
+==============================
+
+1. 数字忧虑之下，柯达押注重启微缩胶片
+【摘要】该公司宣布将重启其微缩胶片产品线，因为对网络攻击和数据丢失的担忧促使人们重新关注模拟记录。
+【原标题】Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm
+【发布时间】2026-12-09T16:08:11.000Z
+【链接】https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html
+
+------------------------------
+
+2. 完成5000台手术后，一名外科医生面临新挑战：退休
+【摘要】彼得·麦坎博士从小就知道自己想当医生。但一旦他最后一次离开手术室，接下来是什么？
+【原标题】After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement
+【发布时间】2026-12-09T15:52:01.000Z
+【链接】https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html
+
+------------------------------
+
+3. 本季送给自己的成人礼物：附带周边商品的儿童套餐
+【摘要】“Home Alone”袜子。“Peanuts”和“Frosty”帽子。多家快餐连锁店正在提供节日主题套餐盒，这些套餐在成人中很受欢迎。
+【原标题】A Grown-Up Gift for Yourself This Season: Kids’ Meals With a Side of Merch
+【发布时间】2026-12-09T15:28:24.000Z
+【链接】https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html
+
+------------------------------
+
+4. 俄罗斯在印度的石油前哨如何将燃料运回本国
+【摘要】一家大部分由俄罗斯拥有的大型炼油厂正在帮助莫斯科补充燃料供应，将石油送往一趟16000英里的往返旅程。
+【原标题】How Russia’s Oil Outpost in India Is Sending Fuel Back Home
+【发布时间】2026-12-09T14:59:41.000Z
+【链接】https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html
+
+------------------------------
+
+5. 爱泼斯坦档案中失踪的这些文件
+【摘要】《纽约时报》的一项分析确定了许多缺失的文件，包括F.B.I.对杰弗里·爱泼斯坦同伙的访谈、关于特朗普总统的线索，以及他与史蒂夫·班农访谈的视频录像。
+【原标题】These Documents Are Missing From the Epstein Files
+【发布时间】2026-12-09T14:26:36.000Z
+【链接】https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html
+
+------------------------------
+
+6. 冒充飞行员骗取245次免费航班的男子被判监禁6个月
+【摘要】检察官表示，一名前空乘人员使用伪造的声称自己是飞行员的徽章，在四年多内骗取了数百次免费航班。
+【原标题】Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison
+【发布时间】2026-12-09T14:25:50.000Z
+【链接】https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html
+
+------------------------------
+
+7. 美国指控一名高管协助Megaspeed将Nvidia芯片转运至中国
+【摘要】一名高管被指控代表Megaspeed转运Nvidia芯片，这是自披露Nvidia首席执行官与一名涉嫌中国情报人员有染以来的首宗刑事指控。
+【原标题】U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China
+【发布时间】2026-12-09T13:54:25.000Z
+【链接】https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
+------------------------------
+
+8. 中国、间谍与人工智能
+【摘要】据报道，中央情报局正在向美国公司提供关于中国人工智能竞争对手的机密情报，这是在一场主导该技术的竞赛中发生的。
+【原标题】China, Spies and A.I.
+【发布时间】2026-12-09T12:49:43.000Z
+【链接】https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html
+
+------------------------------
+
+9. 国防科技初创公司与陆军达成协议，重新设计军用零部件
+【摘要】Amca是一家成立两年的公司，为大型武器系统制造零部件，该公司还筹集了9.6亿美元。
+【原标题】Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts
+【发布时间】2026-12-09T12:30:03.000Z
+【链接】https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html
+
+------------------------------
+
+10. 围绕加密的恐慌内幕
+【摘要】Anthropic和OpenAI近期在互联网常见加密标准中的发现引发了恐慌。
+【原标题】Inside the Freakout Over Encryption
+【发布时间】2026-12-09T11:00:10.000Z
+【链接】https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html
