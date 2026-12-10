@@ -1,0 +1,97 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-10T16:45:10.088Z - 2026-12-10T22:45:10.088Z
+【数量】10
+
+【本邮件新闻标题汇总】
+1. Nvidia股价自黄仁勋回归以来的收益被抹平
+2. 股票因通胀担忧和AI放缓的迹象而下跌
+3. 詹姆斯·卡麦隆在与Skydance的交易中超越《阿凡达》
+4. 与伊顿火灾相关的公用事业高管将退休
+5. 州失业救助金系统遭受网络攻击
+6. 劳工部最终确定规则，允许401(k)进行更具风险的投资
+7. 分裂的Fed最终确定宽松的资本规则，对银行有利
+8. 11月通胀缓和，但价格上涨仍然广泛
+9. 尽管特朗普的竭尽全力，Fed继续推进更高利率
+10. Hogan Lovells 和 Cahill Gordon 合并，作为大型律所进一步整合
+
+==============================
+
+1. Nvidia股价自黄仁勋回归以来的收益被抹平
+【摘要】公司股价承受压力，因为国会加大对黄仁勋的审查，公司发布了延迟的财务申报，详述了新的和棘手的风险
+【原标题】Nvidia’s Stock Erases Gains Since Jensen Huang’s Return
+【发布时间】2026-12-10T22:39:27.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html
+
+------------------------------
+
+2. 股票因通胀担忧和AI放缓的迹象而下跌
+【摘要】标普500持周四下跌近3%，近三周最大单日跌幅，因为投资者预期更多利率上调
+【原标题】Stocks Sink on Inflation Fears and Sign of A.I. Slowdown
+【发布时间】2026-12-10T22:11:46.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html
+
+------------------------------
+
+3. 詹姆斯·卡麦隆在与Skydance的交易中超越《阿凡达》
+【摘要】导演将为David Ellison的娱乐帝国执导两部大预算电影，引发关于Disney《阿凡达》系列未来的疑问
+【原标题】James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance
+【发布时间】2026-12-10T21:40:12.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html
+
+------------------------------
+
+4. 与伊顿火灾相关的公用事业高管将退休
+【摘要】佩德罗·皮佐主持Edison International十年，包括度过摧毁奥尔塔迪纳，加利福尼亚的火灾
+【原标题】Top Executive of Utility Linked to the Eaton Fire Will Retire
+【发布时间】2026-12-10T21:07:53.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html
+
+------------------------------
+
+5. 州失业救助金系统遭受网络攻击
+【摘要】一些州直至周四仍经历系统中断，因为联邦政府已开启调查
+【原标题】State Unemployment Benefits Systems Are Hit in Cyberattack
+【发布时间】2026-12-10T19:37:28.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html
+
+------------------------------
+
+6. 劳工部最终确定规则，允许401(k)进行更具风险的投资
+【摘要】该规则明确路径，对计划管理员在职场退休计划菜单上提供私有信贷、加密货币和其他另类投资
+【原标题】Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s
+【发布时间】2026-12-10T18:57:10.000Z
+【链接】https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html
+
+------------------------------
+
+7. 分裂的Fed最终确定宽松的资本规则，对银行有利
+【摘要】银行称，这些变化将促进更多放贷，而批评人士担心缓冲减少将加剧系统性风险
+【原标题】Divided Fed Finalizes Looser Capital Rules for Banks
+【发布时间】2026-12-10T17:44:48.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html
+
+------------------------------
+
+8. 11月通胀缓和，但价格上涨仍然广泛
+【摘要】消费者价格指数随油价下跌小幅下降，尽管能源成本压制了其他领域，消费者仍继续消费
+【原标题】Inflation Eased in November, but Price Increases Remain Widespread
+【发布时间】2026-12-10T17:36:52.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html
+
+------------------------------
+
+9. 尽管特朗普的竭尽全力，Fed继续推进更高利率
+【摘要】高官周三发出坚定讯息，表明他们致力于遏制通胀，即便他们维持认为可以在不损害劳动力市场的情况下实现
+【原标题】Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates
+【发布时间】2026-12-10T17:27:47.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html
+
+------------------------------
+
+10. Hogan Lovells 和 Cahill Gordon 合并，作为大型律所进一步整合
+【摘要】这笔交易随着法律事务所寻求扩大规模以更好竞争人才，在最受追捧律师的日益激烈的竞争中
+【原标题】Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further
+【发布时间】2026-12-10T17:11:23.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html
