@@ -1,0 +1,79 @@
+Google News - 中文新闻汇总
+
+【来源】Google News
+【时间】2026-12-10T20:10:28.110Z - 2026-12-10T22:10:28.110Z
+【数量】8
+
+【本邮件新闻标题汇总】
+1. 以色列议会将就组建新政府举行投票，该新政府将使 Netanyahu 出局：实时更新 - The New York Times
+2. Jensen Huang 承诺重塑 Nvidia 的芯片业务以防止走私 - The New York Times
+3. Don McLean，歌手兼作家，作品有《American Pie》和《Vincent》，81 岁去世 - Variety
+4. Michigan 聘请 Jake Dickert：Wolverines 挖走符合 CFP 条件的 Wake Forest 教练，以取代 Kyle Whittingham - CBS Sports
+5. 关键 Windows 漏洞正被数十个对手大规模利用 - Ars Technica
+6. 股市今天：股票在 CPI 数据确立了美联储加息的预期后下跌 - WSJ
+7. 戴安娜“复仇礼服”的出售价为 580 万美元，其买家被揭露 - The Guardian
+8. Nvidia 支持的 Nscale 因资金紧张暂停 Anthropic 数据中心的工作 - Reuters
+
+==============================
+
+1. 以色列议会将就组建新政府举行投票，该新政府将使 Netanyahu 出局：实时更新 - The New York Times
+【摘要】以色列议会将就组建新政府举行投票，该新政府将使 Netanyahu 出局：实时更新 The New York Times
+【原标题】Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates - The New York Times
+【发布时间】2026-12-10T22:02:04.000Z
+【链接】https://news.google.com/rss/articles/CBMifEFVX3lxTE96dTN2NFhTN1dIV1NPazlrdW50YjE5NDJCdmROOE0yaFlhYjA3VlVvclkyY0hNa0xpRy1ubkNWNUk5YlQ3b1M5X2JFb3dtTkF2Qld1Y2dyMVpnclQ5dUltbDhxbnpDUEZHR3oyQzhoVi1rQXZCNUNNRm0xMFo?oc=5
+
+------------------------------
+
+2. Jensen Huang 承诺重塑 Nvidia 的芯片业务以防止走私 - The New York Times
+【摘要】Jensen Huang 承诺重塑 Nvidia 的芯片业务以防止走私 The New York Times
+【原标题】Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling - The New York Times
+【发布时间】2026-12-10T21:49:17.000Z
+【链接】https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5
+
+------------------------------
+
+3. Don McLean，歌手兼作家，作品有《American Pie》和《Vincent》，81 岁去世 - Variety
+【摘要】Don McLean，歌手兼作家，作品有《American Pie》和《Vincent》，81 岁去世 Variety
+【原标题】Don McLean, Singer and Writer of ‘American Pie’ and ‘Vincent,’ Dies at 81 - Variety
+【发布时间】2026-12-10T21:23:00.000Z
+【链接】https://news.google.com/rss/articles/CBMiggFBVV95cUxPUzNiMENud1huaFBDSVdpcWVIclBFMVFETzdsanBpcTRlUV9GeU1YSWpTakpWSzBKTE5vci1FY2x5RG5NWlR2Uk15VHB2dlZqSjdwUncxd3NLbENKOFhMMjQ2R2djcVMtSWFkZDBUV0loYlJ5SWhuQW5Hck1Mb2NWSFRB?oc=5
+
+------------------------------
+
+4. Michigan 聘请 Jake Dickert：Wolverines 挖走符合 CFP 条件的 Wake Forest 教练，以取代 Kyle Whittingham - CBS Sports
+【摘要】Michigan 聘请 Jake Dickert：Wolverines 挖走符合 CFP 条件的 Wake Forest 教练，以取代 Kyle Whittingham CBS Sports
+【原标题】Michigan hires Jake Dickert: Wolverines poach CFP-bound Wake Forest coach to replace Kyle Whittingham - CBS Sports
+【发布时间】2026-12-10T21:19:00.000Z
+【链接】https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXh5YXpyZ0tQRFAtRXExRVJSODFQcDJVSUNJZ3lzeENCODdoaDBBeHlOcjgtdlYyR0dWSE1JTnViNGxhTGg5TWVCVWJDLVdsMTY1TUZ2UzVTd0RSMFhXR19lTnJSbXY0dnZLd3l3aE9Hc2EzNmNreTk2UG5KaTFtdWhvRjQ0QkpsRjNqZ256Wk9SZ0NaMmFxYWFoSVlKY0RoY3RhSlNvQ0d4TWJGVHBwZDVpZWU?oc=5
+
+------------------------------
+
+5. 关键 Windows 漏洞正被数十个对手大规模利用 - Ars Technica
+【摘要】关键 Windows 漏洞正被数十个对手大规模利用 Ars Technica
+【原标题】Critical Windows vulnerability is under mass exploitation by dozens of adversaries - Ars Technica
+【发布时间】2026-12-10T21:02:53.000Z
+【链接】https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ?oc=5
+
+------------------------------
+
+6. 股市今天：股票在 CPI 数据确立了美联储加息的预期后下跌 - WSJ
+【摘要】股市今天：股票在 CPI 数据确立了美联储加息的预期后下跌 WSJ
+【原标题】Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes - WSJ
+【发布时间】2026-12-10T20:24:00.000Z
+【链接】https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5
+
+------------------------------
+
+7. 戴安娜“复仇礼服”的出售价为 580 万美元，其买家被揭露 - The Guardian
+【摘要】戴安娜“复仇礼服”的出售价为 580 万美元，其买家被揭露 The Guardian
+【原标题】Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed - The Guardian
+【发布时间】2026-12-10T20:13:00.000Z
+【链接】https://news.google.com/rss/articles/CBMiigFBVV95cUxPRHJYMl9CZXU3d2pHc3k4U0ZHbmFkS0l4Ums3b0ZyVjBiMkR0TVZLaEhud3Z5VklBSDNRVk5wdWQzbnZVWEV5VXdkU3BNczQzVVhmeUMyRTJUZElDVXpCTlkxY1dXbHBBM2g5TkRMSVl6eDZTb0ZnV1B5RTRHZDFnZkF4eXZscWdMZ2c?oc=5
+
+------------------------------
+
+8. Nvidia 支持的 Nscale 因资金紧张暂停 Anthropic 数据中心的工作 - Reuters
+【摘要】Nvidia 支持的 Nscale 因资金紧张暂停 Anthropic 数据中心的工作 Reuters
+【原标题】Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters
+【发布时间】2026-12-10T20:10:31.000Z
+【链接】https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5
