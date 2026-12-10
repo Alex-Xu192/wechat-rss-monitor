@@ -1,0 +1,88 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-10T10:45:10.078Z - 2026-12-10T16:45:10.078Z
+【数量】9
+
+【本邮件新闻标题汇总】
+1. 这是最新的。
+2. 这是最新的。
+3. 尽管特朗普竭尽全力，联邦储备系统仍推进加息
+4. 我在现实中给妈妈包了一个 Hallmark 圣诞
+5. Nvidia 的传奇被视为欧洲与美国、中国关系的“游戏规则改变者”
+6. 本田在电动车高成本赌注失败后更换首席执行官
+7. 欧洲最富有的人来自快时尚
+8. 空客喷气式飞机的开关可能导致发动机熄火，调查人员表示
+9. Kevin Warsh 在联邦储备系统面临新挑战
+
+==============================
+
+1. 这是最新的。
+【摘要】这是最新的。
+【原标题】Here’s the latest.
+【发布时间】2026-12-10T16:22:50.000Z
+【链接】https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november/latest
+
+------------------------------
+
+2. 这是最新的。
+【摘要】这是最新的。
+【原标题】Here’s the latest.
+【发布时间】2026-12-10T16:08:26.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html
+
+------------------------------
+
+3. 尽管特朗普竭尽全力，联邦储备系统仍推进加息
+【摘要】官员在周三发送了决定性信号，表明他们致力于遏制通胀，即使他们声称可以在不损害就业市场的前提下实现这一目标。
+【原标题】Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates
+【发布时间】2026-12-10T14:49:24.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html
+
+------------------------------
+
+4. 我在现实中给妈妈包了一个 Hallmark 圣诞
+【摘要】一次前往堪萨斯城参加公司圣诞派对的旅行，让作者的母亲有机会观看舞台演出、购买限量版商品，甚至亲吻她的电视电影暗恋对象。
+【原标题】I Wrapped My Mom in a Real-Life Hallmark Christmas
+【发布时间】2026-12-10T14:34:50.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html
+
+------------------------------
+
+5. Nvidia 的传奇被视为欧洲与美国、中国关系的“游戏规则改变者”
+【摘要】欧洲长期处于超级大国争夺技术主导权的中间位置。如今，它在面对美国监管宽松的证据增强怀疑的情况下，努力在自身利益之间取得平衡。
+【原标题】Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China
+【发布时间】2026-12-10T14:11:42.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html
+
+------------------------------
+
+6. 本田在电动车高成本赌注失败后更换首席执行官
+【摘要】本田请来一位年轻工程师担任扭转局面的领导者，但分析人士警告，离任首席执行官可能仍在幕后掌控。
+【原标题】Honda Replaces C.E.O. After a Costly Bet on EVs Falters
+【发布时间】2026-12-10T13:44:23.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html
+
+------------------------------
+
+7. 欧洲最富有的人来自快时尚
+【摘要】Zara 的创始人在亿万富翁榜单上超过了奢侈品巨头贝尔纳尔·阿尔诺。这标志着时代的变迁。
+【原标题】Europe’s Richest Person Hails From Fast Fashion
+【发布时间】2026-12-10T13:44:15.000Z
+【链接】https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html
+
+------------------------------
+
+8. 空客喷气式飞机的开关可能导致发动机熄火，调查人员表示
+【摘要】新西兰航空安全当局引用了2024年一次机上火灾开关可能自行释放导致发动机熄火的航班。空客称正在对开关进行改动。
+【原标题】Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say
+【发布时间】2026-12-10T13:16:53.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
+
+------------------------------
+
+9. Kevin Warsh 在联邦储备系统面临新挑战
+【摘要】联邦储备系统主席面临困境，因为在央行持续与顽固通胀作斗争时，必须在保持投资者和特朗普总统满意的同时维持政策。
+【原标题】Kevin Warsh’s New Challenge at the Fed
+【发布时间】2026-12-10T13:00:38.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
