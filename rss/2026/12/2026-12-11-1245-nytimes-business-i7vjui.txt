@@ -1,0 +1,34 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-10T22:45:10.112Z - 2026-12-11T04:45:10.112Z
+【数量】3
+
+【本邮件新闻标题汇总】
+1. 美国起诉高管协助Megaspeed将Nvidia芯片转移至中国
+2. 我用真实的Hallmark圣诞把妈妈包裹在一起
+3. 州失业救济系统遭受网络攻击
+
+==============================
+
+1. 美国起诉高管协助Megaspeed将Nvidia芯片转移至中国
+【摘要】一名高管被指在Megaspeed名下帮助转移Nvidia芯片，这是自Nvidia首席执行官与一名疑似中国情报人员有染的披露后首次提出的刑事指控。
+【原标题】U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China
+【发布时间】2026-12-11T02:56:53.000Z
+【链接】https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
+------------------------------
+
+2. 我用真实的Hallmark圣诞把妈妈包裹在一起
+【摘要】一次前往堪萨斯城参加公司圣诞派对的旅行，让作者的母亲有机会观看舞台演出、购买限量版商品，甚至亲吻她的电视电影情人。
+【原标题】I Wrapped My Mom in a Real-Life Hallmark Christmas
+【发布时间】2026-12-11T01:21:14.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html
+
+------------------------------
+
+3. 州失业救济系统遭受网络攻击
+【摘要】部分州在周四仍出现系统故障，因为联邦政府启动了调查。
+【原标题】State Unemployment Benefits Systems Are Hit in Cyberattack
+【发布时间】2026-12-10T23:37:59.000Z
+【链接】https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html
