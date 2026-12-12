@@ -1,0 +1,61 @@
+NYTimes Business - 中文新闻汇总
+
+【来源】NYTimes Business
+【时间】2026-12-12T04:45:10.084Z - 2026-12-12T10:45:10.084Z
+【数量】6
+
+【本邮件新闻标题汇总】
+1. TIAA为何向一名女性的退休账户添加陌生人？
+2. 无法与时俱进的电网
+3. 美国对亚洲的贸易和技术施压或为墨西哥带来机遇
+4. 伊朗战争或将开启新的全球能源秩序
+5. 警方转向人工智能，寻求更多工具协助侦破枪支犯罪
+6. 黑客攻击泄露哈里王子、比尔·盖茨等领导人的护照详细信息
+
+==============================
+
+1. TIAA为何向一名女性的退休账户添加陌生人？
+【摘要】TIAA要求一位退休教授指定一名可信联系人，以防自己对她的健康状况感到担忧。但随后，它又添加了两名她从未见过的人。
+【原标题】TIAA Added Random People to a Woman’s Retirement Account. Why?
+【发布时间】2026-12-12T10:01:52.000Z
+【链接】https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html
+
+------------------------------
+
+2. 无法与时俱进的电网
+【摘要】PJM Interconnection曾处于领先地位，是该国最大的电力网络，如今却因数据中心的需求而承受巨大压力，并未能增加新的电源。结果如何？电价飙升。
+【原标题】The Electrical Grid That Couldn’t Stay Current
+【发布时间】2026-12-12T10:01:52.000Z
+【链接】https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html
+
+------------------------------
+
+3. 美国对亚洲的贸易和技术施压或为墨西哥带来机遇
+【摘要】由于对中国的担忧，美国新的芯片限制和关税正在挤压东南亚。墨西哥希望从中获益。
+【原标题】U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening
+【发布时间】2026-12-12T10:01:37.000Z
+【链接】https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html
+
+------------------------------
+
+4. 伊朗战争或将开启新的全球能源秩序
+【摘要】与伊朗的战争刺激了对电动汽车、太阳能电池板和其他使人们免受高油气价格影响的技术的投资。但如果燃料价格下跌，这一趋势还会持续吗？
+【原标题】Iran War Could Usher in a New Energy World Order
+【发布时间】2026-12-12T10:01:04.000Z
+【链接】https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html
+
+------------------------------
+
+5. 警方转向人工智能，寻求更多工具协助侦破枪支犯罪
+【摘要】一些地方机构正使用一款人工智能程序快速追踪犯罪现场的子弹，这引发了关于人工智能在收集线索方面的潜力和局限性的疑问。
+【原标题】Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime
+【发布时间】2026-12-12T10:00:09.000Z
+【链接】https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html
+
+------------------------------
+
+6. 黑客攻击泄露哈里王子、比尔·盖茨等领导人的护照详细信息
+【摘要】一名研究人员表示，他攻破了六个国家的边境控制系统，获取了埃马纽埃尔·马克龙、纳伦德拉·莫迪、哈里王子、比尔·盖茨等人的旅行证件信息。
+【原标题】Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders
+【发布时间】2026-12-12T09:02:33.000Z
+【链接】https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
